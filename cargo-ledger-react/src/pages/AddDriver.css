@@ -1,0 +1,66 @@
+.add-driver-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    background-image: url(editbg2.jpg);
+    padding: 20px;
+}
+
+.add-driver-form {
+    width: 420px;
+    background-color: #111;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid white;
+    box-shadow:
+        0 0 10px white,
+        0 0 40px black;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.add-driver-title {
+    color: rgb(255, 187, 0);
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.add-driver-input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+    outline: none;
+}
+
+.add-driver-input:focus {
+    border-color: rgb(255, 187, 0);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    font-weight: bold;
+}
+
+.add-driver-btn {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-driver-btn:hover {
+    background-color: rgb(255, 187, 0);
+}

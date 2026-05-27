@@ -1,0 +1,128 @@
+.load-page {
+    min-height: 100vh;
+    background: black;
+    color: white;
+    padding: 20px;
+}
+
+/* HEADER */
+.load-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.load-title {
+    font-size: 50px;
+    color: rgb(255, 187, 0);
+}
+
+/* SEARCH BOX (RIGHT TOP) */
+.load-search-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.load-search-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background: black;
+    color: white;
+    width: 220px;
+}
+
+.search-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.search-btns button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+}
+
+.search-btns button:hover {
+    background: rgb(255, 187, 0);
+}
+
+/* LOAD GRID */
+.load-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* CARD */
+.load-card {
+    width: 320px;
+    padding: 20px;
+    background: #111;
+    border: 1px solid white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px white;
+    transition: 0.3s;
+}
+
+.load-card:hover {
+    transform: scale(1.03);
+    border-color: rgb(255, 187, 0);
+}
+
+/* BUTTONS */
+.edit-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: rgb(255, 187, 0);
+    font-weight: bold;
+}
+
+.edit-btn:hover {
+    background: white;
+}
+
+/* ASSIGN BOX */
+.assign-box {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.assign-box input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid white;
+    background: black;
+    color: white;
+}
+
+.assign-box button {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+}
+
+.assign-box button:hover {
+    background: rgb(255, 187, 0);
+}
+
+/* NO LOADS */
+.no-loads {
+    color: rgb(255, 187, 0);
+}

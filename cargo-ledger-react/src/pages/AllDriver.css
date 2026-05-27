@@ -1,0 +1,96 @@
+.driver-page{
+    color: white;
+    padding: 20px;
+    min-height: 100vh;
+    background-color: black;
+}
+
+.driver-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.driver-title{
+    font-size: 60px;
+    margin: 0;
+    color: rgb(255, 187, 0);
+}
+
+.sort-card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #111;
+    border: 1px solid white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px white, 0 0 40px black;
+}
+
+.sort-card label{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sort-card select{
+    padding: 8px 12px;
+    background: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.driver-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.driver-card{
+    width: 250px;
+    padding: 40px;
+    background-color: #111;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px white, 0 0 60px black;
+    transition: 0.3s;
+}
+
+.driver-card:hover{
+    transform: scale(1.05);
+    background-color: #222;
+}
+
+.driver-card h2{
+    color: rgb(255, 187, 0);
+}
+
+.driver-button{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.driver-btn{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+.driver-btn:hover{
+    background: rgb(255, 187, 0);
+}
+
+.no-drivers{
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+}

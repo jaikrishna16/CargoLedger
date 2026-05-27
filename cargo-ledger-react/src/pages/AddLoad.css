@@ -1,0 +1,56 @@
+.load-form-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    padding: 20px;
+}
+
+.load-form {
+    width: 420px;
+    background-color: #111;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid white;
+    box-shadow: 0 0 10px white, 0 0 40px black;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.load-form h1 {
+    color: rgb(255, 187, 0);
+    text-align: center;
+}
+
+.load-form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+    outline: none;
+}
+
+.load-form input:focus {
+    border-color: rgb(255, 187, 0);
+}
+
+.load-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.load-form button:hover {
+    background-color: rgb(255, 187, 0);
+}
+.load-form input[type="date"] {
+    color-scheme: dark; 
+    accent-color: rgb(255, 187, 0); 
+}

@@ -1,0 +1,72 @@
+.admin-page {
+    min-height: 100vh;
+    color: white;
+    padding: 20px;
+
+    background-image: url(/bg4.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.admin-title {
+    font-size: 50px;
+    margin-left: 20%;
+    color: rgb(255, 187, 0);
+}
+
+.revenue-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+}
+
+.revenue-btn:hover {
+    background: rgb(255, 187, 0);
+}
+
+.admin-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.admin-row {
+    display: flex;
+    gap: 45px;
+}
+
+.admin-card {
+    width: 320px;
+    padding: 20px;
+    background: rgb(255, 187, 0);
+    border-radius: 12px;
+    box-shadow: 0 0 10px black;
+    transition: 0.3s;
+    cursor: pointer;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.admin-card:hover {
+    transform: scale(1.03);
+}
+
+.admin-card h2 {
+    color: black;
+    text-align: center;
+}
+
+.revenue-section {
+    margin-top: 30px;
+}

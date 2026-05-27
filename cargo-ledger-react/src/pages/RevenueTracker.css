@@ -1,0 +1,88 @@
+.admin-page {
+    min-height: 100vh;
+    background: black;
+    color: white;
+    padding: 20px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.admin-title {
+    font-size: 50px;
+    color: rgb(255, 187, 0);
+}
+
+.revenue-wrapper {
+    position: relative;
+}
+
+.revenue-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.revenue-btn:hover {
+    background: rgb(255, 187, 0);
+}
+
+.revenue-section {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 500px;
+    padding: 20px;
+    margin: 40px;
+    background: #111;
+    border-radius: 15px;
+    border: 1px solid rgb(255, 187, 0);
+    box-shadow: 0 0 10px black;
+    z-index: 100;
+    top: 100px;
+}
+.revenue-section:hover{
+    transform: scale(1.05);
+    background-color: rgb(53, 52, 52);
+}
+.admin-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin-top: 40px;
+}
+
+.admin-row {
+    display: flex;
+    gap: 45px;
+}
+
+.admin-card {
+    width: 320px;
+    padding: 20px;
+    background: rgb(255, 187, 0);
+    border-radius: 12px;
+    box-shadow: 0 0 10px black;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.admin-card:hover {
+    transform: scale(1.03);
+}
+
+.admin-card h2 {
+    color: black;
+    text-align: center;
+}
+.expense-btn:hover{
+    background-color: rgb(255,187,0);
+}
